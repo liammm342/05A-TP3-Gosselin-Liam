@@ -1,18 +1,20 @@
-*{ box-sizing: border-box;}
+* {
+	box-sizing: border-box;
+}
 
 
 /* Typographies / Couleurs (exemples : titres, paragraphes, liens, etc.)
 ========================================================================== */
 
-body{
-	background-color: white;
-	
+body {
+	background-color: rgb(222, 225, 223);
+
 }
 
 /* Mise en page (positionnement)
 ========================================================================== */
 
-.container{
+.container {
 	width: 90%;
 	max-width: 1200px;
 	margin: 0 auto;
@@ -38,3 +40,69 @@ body{
 ========================================================================== */
 /* À utiliser seulement si nécessaire. Les règles de styles devraient être 
 toujours le plus général / réutilisable possible*/
+.logo1 {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.emp1 ul {
+	display: flex;
+	gap: 40px;
+	list-style: none;
+	
+}
+.emp1 ul :hover {
+	color: aqua;
+}
+
+.back {
+	background-color: aliceblue;
+}
+
+h1 {
+	padding: 10px
+}
+
+.grid-4-col {
+	display: grid;
+	align-items: center;
+	justify-content: center;
+	grid-template-columns: 1fr 1fr 1fr 1fr;
+	gap: 15px;
+
+	img {
+		width: 100%;
+		border-radius: 15px;
+	}
+}
+
+img {
+	max-width: 100%;
+}
+
+.span-2x2 {
+	grid-column: span 2;
+	grid-row: span 2;
+}
+
+.gigachad {
+	grid-row: 3;
+	grid-column: 4;
+}
+
+.fille {
+	grid-row: 3;
+	grid-column: 3;
+}
+
+.frm-compte {
+	display: flex;
+	flex-direction: column;
+	background-color: aliceblue;
+	border: 1px solid black;
+	border-radius: 15px;
+	padding: 20px;
+	gap: 15px;
+	
+}

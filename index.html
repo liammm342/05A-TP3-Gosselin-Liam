@@ -9,8 +9,53 @@
 </head>
 
 <body>
-	<!-- Vous devez ajouter vos balises sous ce commentaire -->
-	
+	<header class="back">
+		<div class="container logo1">
+			<img src="img/equigest-logo.png" alt="">
+			<nav class="emp1">
+				<ul>
+					<li><a href="Employés.html">Employés</a></li>
+					<li><a href="#">Crée un Employés</a></li>
+					<li><a href="#">Mon compte</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<main class="container">
+		<div>
+			<h1>Nous choisir, c'est s'instruire</h1>
+		</div>
+
+		<div class="list-img grid-4-col">
+			<img src="img/employes/employe-1.jpg" alt="">
+			<img src="img/employes/employe-2.jpg" alt="">
+			<img src="img/employes/employe-3.jpg " alt="" class="span-2x2">
+			<img src="img/employes/employe-4.jpg" alt="" class="gigachad">
+			<img src="img/employes/employe-5.jpg" alt="" class="fille">
+
+			<form action="https://httpbin.org/post" class="frm-compte" method="post">
+				<label for="txt-prenom">Votre prenom :</label>
+				<input type="text" name="txt-prenom" id="txt-prenom" required>
+				<label for="txt-nom">Votre nom :</label>
+				<input type="text" name="txt-nom" id="txt-nom" required>
+				<div>
+					<input type="checkbox" name="ckb-liste" id="ckb-liste" checked>
+					<label for="ckb-liste">Se souvenir de moi</label>
+				</div>
+				<input type="submit" value="Connexion">
+			</form>
+
+
+
+
+		</div>
+
+
+	</main>
+	<footer>
+	</footer>
+
 </body>
 
 </html>
