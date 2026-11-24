@@ -50,8 +50,9 @@ toujours le plus général / réutilisable possible*/
 	display: flex;
 	gap: 40px;
 	list-style: none;
-	
+
 }
+
 .emp1 ul :hover {
 	color: aqua;
 }
@@ -104,5 +105,17 @@ img {
 	border-radius: 15px;
 	padding: 20px;
 	gap: 15px;
-	
+
+}
+
+.grid-3-col {
+	display: grid;
+	gap: 20px;
+	grid-template-columns: 1fr 1fr 1fr;
+
+	img {
+		width: 100%;
+		display: grid;
+		border-radius: 20px;
+	}
 }
