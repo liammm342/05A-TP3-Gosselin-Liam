@@ -105,6 +105,8 @@ img {
 	border-radius: 15px;
 	padding: 20px;
 	gap: 15px;
+	grid-column: 1;
+	grid-row: 2;
 
 }
 
@@ -126,27 +128,103 @@ img {
 .title-cont{
 	display: grid;
 }
-.Numero1 {
+.Numero1-1 {
 	display: grid;
-	grid-template-columns: 1fr 1fr;	 
+	grid-template-columns: 1fr 1fr;
+	grid-column: 1;
+	grid-row: 1;	 
 	.Numero2 {
 	border: 2px solid black;
+}	
+}
+.Numero1-2 {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	grid-column: 1;
+	grid-row: 2;	 
+	.Numero2 {
+	border: 2px solid black;
+}	
+}
+.Numero1-3 {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	grid-column: 1;
+	grid-row: 3;	 
+	.Numero2 {
+	border: 2px solid black;
+
+	
 }	
 }
 .Fiche1 {
 	display: grid;
 	grid-template-columns: 1fr 1fr;
 	gap: 20px;
+	align-items: start;
 	img {
 			width: 100%;
 		display: grid;
 		border-radius: 20px;
 	}
 }
-.grid3{
-	display: grid;
-	align-items: center;
-	justify-content: center;
-	grid-template-columns: 1fr 1fr 1fr 1fr;
-	gap: 15px;
+
+.video-demo {
+	width: 30%;
+	border-radius: 20px;
+	
+}
+
+.defilement-horizontal {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.fiche-horaire1 table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 520px;
+}
+
+.fiche-horaire1 th,
+.fiche-horaire1 td {
+    border: 1px solid #333;
+    padding: 10px;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.843);
+}
+body {
+	background-color: darkgrey;
+}
+header {
+	border-radius: 20px;
+	background-color: azure	;
+}
+footer {
+	border-radius: 20px;
+}
+
+.signature {
+    text-align: center;
+    border-top: 1px solid black;
+    padding: 55px;
+    margin-top: 15px;
+    background-color: azure;
+}
+.ft1 {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    align-items: center;
+    gap: 8px;
+}
+.grille-deux-colonnes{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+}
+.back {
+    background-color: rgb(77, 255, 136, 0.843);
+    margin: 10px;
 }

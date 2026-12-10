@@ -9,42 +9,113 @@
 </head>
 
 <body>
-    <header>
-        <h1>Gabriel Moreau</h1>
+    <header class="container">
+        <meta name="viewport">
+        <div class="clogo1">
+            <a href="index.html"><img src="img/equigest-logo.png" alt=""></a>
+            <nav class="emp1">
+                <ul>
+                    <li><a href="Employés.html">Employés</a></li>
+                    <li><a href="Créeremoloyé.html">Crée un Employés</a></li>
+                    <li><a href="ficheemployés.html">Mon compte</a></li>
+                </ul>
+            </nav>
+        </div>
+         <div class="titre-cont">
+            <h2>Employés</h2>
+            <form action="">
+                <label for="txt-mclé">Mot clé</label>
+                <input type="text" id="txt-mclé" name="txt-mclé">
+                <input type="submit" value="chercher">
+            </form>
+        </div>
     </header>
     <main class="container">
+        <h1>Gabriel Moreau</h1>
         <h1>Informations</h1>
         <div class="information1"></div>
         <div class="Fiche1">
             <img src="img/employes/employe-2.jpg" alt="">
             <div class="grid3">
-                <div class="Numero1">
+                <div class="Numero1-1">
                     <h1>Tél. travail</h1>
                     <div class="Numero2">
                         <h1>418-234-5532</h1>
                     </div>
                 </div>
-                <div class="Numero1">
-                    <h1>Tél. travail</h1>
+                <div class="Numero1-2">
+                    <h1>Tél. perso</h1>
                     <div class="Numero2">
                         <h1>418-234-5532</h1>
                     </div>
                 </div>
-                <div class="Numero1">
-                    <h1>Tél. travail</h1>
+                <div class="Numero1-3">
+                    <h1>Courriel</h1>
                     <div class="Numero2">
-                        <h1>418-234-5532</h1>
+                        <h1>nom@gmail.com</h1>
                     </div>
                 </div>
             </div>
         </div>
 
 
-
-
+        <section class="fiche-horaire1">
+            <h2>Horaire</h2>
+            <div class="defilement-horizontal1">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Heures</th>
+                            <th>Lun</th>
+                            <th>Mar</th>
+                            <th>Mer</th>
+                            <th>Jeu</th>
+                            <th>Ven</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>9h à 12h</td>
+                            <td></td>
+                            <td rowspan="2">Administration</td>
+                            <td rowspan="2">Formation</td>
+                            <td></td>
+                            <td rowspan="3">Congé</td>
+                        </tr>
+                        <tr>
+                            <td>12h à 15h</td>
+                            <td rowspan="2">Réunion d'équipe</td>
+                            <td rowspan="2">Projet client</td>
+                        </tr>
+                        <tr>
+                            <td>15h à 18h</td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        <div class="Map1">
+        <iframe id="inlineFrameExample" title="Inline Frame Example" width="300" height="200"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-0.004017949104309083%2C51.47612752641776%2C0.00030577182769775396%2C51.478569861898606&amp;layer=mapnik">
+        </iframe>
+        </div>
 
 
     </main>
+    <footer class="container">
+		   <div class="container logo1">
+                <div class="ft1">
+                    <p>EquiGest :</p>
+                    <a href="#">adresse</a>
+                </div>
+                <a href="tel:4185550199">Téléphone : 418-544-0122</a>
+            </div>
+
+            <p class="signature">Site réalisé par Liam Gosselin | Dans le cadre du cours Interfaces Web | Cégep Garneau
+            </p>
+	</footer>
 
 </body>
 

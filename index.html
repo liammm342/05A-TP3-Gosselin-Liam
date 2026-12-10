@@ -9,17 +9,25 @@
 </head>
 
 <body>
-	<header class="back">
+	<header class="container">
 		<div class="container logo1">
 			<img src="img/equigest-logo.png" alt="">
 			<nav class="emp1">
 				<ul>
 					<li><a href="Employés.html">Employés</a></li>
-					<li><a href="#">Crée un Employés</a></li>
-					<li><a href="#">Mon compte</a></li>
+					<li><a href="Créeremoloyé.html">Crée un Employés</a></li>
+					<li><a href="ficheemployés.html">Mon compte</a></li>
 				</ul>
 			</nav>
 		</div>
+		 <div class="titre-cont">
+            <h2>Employés</h2>
+            <form action="">
+                <label for="txt-mclé">Mot clé</label>
+                <input type="text" id="txt-mclé" name="txt-mclé">
+                <input type="submit" value="chercher">
+            </form>
+        </div>
 	</header>
 
 	<main class="container">
@@ -46,14 +54,25 @@
 				<input type="submit" value="Connexion">
 			</form>
 
-
-
-
 		</div>
 
+		<video class="video-demo" controls>
+			<source src="video/demo-application.mp4" type="video/mp4">
+			<source src="video/demo-application.mp4" type="video/webm">
+		</video>
 
 	</main>
-	<footer>
+	<footer class="container">
+		   <div class="container logo1">
+                <div class="ft1">
+                    <p>EquiGest :</p>
+                    <a href="#">adresse</a>
+                </div>
+                <a href="tel:4185550199">Téléphone : 418-544-0122</a>
+            </div>
+
+            <p class="signature">Site réalisé par Liam Gosselin | Dans le cadre du cours Interfaces Web | Cégep Garneau
+            </p>
 	</footer>
 
 </body>
