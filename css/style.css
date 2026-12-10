@@ -228,3 +228,19 @@ footer {
     background-color: rgb(77, 255, 136, 0.843);
     margin: 10px;
 }
+.h1pt2 {
+	background-color: #333;
+	color: white;
+}
+.grid-5-col {
+	display: grid;
+	align-items: center;
+	grid-template-rows: 1;
+	grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+	grid-template-rows: 2;
+    gap: 15px;
+	text-align: center;
+img {
+
+}
+}
